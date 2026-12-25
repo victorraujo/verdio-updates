@@ -1,0 +1,11 @@
+{
+  "version": "1.0.24",
+  "url": "https://github.com/victorraujo/verdio-updates/releases/latest",
+  "messages": [
+    {
+      "id": "boas-vindas",
+      "title": "Bem-vindo ao Verdio!",
+      "body": "Por aqui recebes novidades e avisos de atualização da app."
+    }
+  ]
+}
