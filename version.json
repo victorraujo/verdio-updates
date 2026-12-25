@@ -3,11 +3,16 @@
   "url": "https://github.com/victorraujo/verdio-updates/releases/latest",
   "messages": [
     {
-      "id": "novidade-com-foto",
+      "id": "novidade-com-foto-2",
       "title": "Novidade no Verdio!",
       "body": "Olha como ficou o novo visual.",
-      "image": "https://raw.githubusercontent.com/victorraujo/verdio-updates/main/imagens/img-novo-visual-upd-01.png"
+      "image": "https://raw.githubusercontent.com/victorraujo/verdio-updates/main/imagens/NOME-DA-FOTO.png",
       "url": "https://github.com/victorraujo/verdio-updates/releases/latest"
+    },
+    {
+      "id": "boas-vindas",
+      "title": "Bem-vindo ao Verdio!",
+      "body": "Por aqui você recebe novidades e avisos de atualização do app."
     }
   ]
 }
