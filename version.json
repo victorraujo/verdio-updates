@@ -1,17 +1,18 @@
 {
-  "version": "1.0.24",
-  "url": "https://github.com/victorraujo/verdio-updates/releases/download/v1.0.25/verdio.apk",
-  "messages": [
+  "versão": "1.0.25",
+  "url": "https://github.com/victorraujo/verdio-updates/releases/download/v1.0.25/verdio.oficial.apk",
+  "apk_url": "https://github.com/victorraujo/verdio-updates/releases/download/v1.0.25/verdio.oficial.apk",
+  "mensagens": [
     {
-      "id": "novidade-com-foto-ofc01",
-      "title": "Novidade no Verdio!",
-      "body": "Olha como ficou o novo visual.",
-      "image": "https://raw.githubusercontent.com/victorraujo/verdio-updates/main/imagens/v1.0.25-novo-visual-verdio-oficial.png?v=2"
+      "eu ia": ":-com-foto-ofc01",
+      "título": "Novidade no Verdio!",
+      "corpo": "Olha como ficou o novo visual. Toque para atualizar.",
+      "imagem": "https://raw.githubusercontent.com/victorraujo/verdio-updates/main/capa.png"
     },
     {
-      "id": "boas-vindas",
-      "title": "Bem-vindo ao Verdio!",
-      "body": "Por aqui você recebe novidades e avisos de atualização do app."
+      "eu ia": "boas-vindas",
+      "título": "Bem-vindo ao Verdio!",
+      "corpo": "Por aqui você recebe novidades e avisos de atualização do app."
     }
   ]
 }
