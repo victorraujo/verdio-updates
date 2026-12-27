@@ -14,5 +14,19 @@
       "title": "Bem-vindo ao Verdio!",
       "body": "Por aqui você recebe novidades e avisos de atualização do app."
     }
+  ],
+  "api_url": "",
+  "piped_instances": [
+    "https://api.piped.private.coffee",
+    "https://pipedapi.kavin.rocks",
+    "https://api.piped.projectsegfau.lt",
+    "https://pipedapi.leptons.xyz",
+    "https://pipedapi.adminforge.de",
+    "https://pipedapi.nosebs.ru"
+  ],
+  "invidious_instances": [
+    "https://yewtu.be",
+    "https://inv.nadeko.net",
+    "https://invidious.nerdvpn.de"
   ]
 }
