@@ -1,7 +1,12 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "url": "https://github.com/victorraujo/verdio-updates/releases/download/oficial/verdio.oficial.apk",
   "messages": [
+    {
+      "id": "nova-update-1.0.31-pesquisa",
+      "title": "Verdio v1.0.31 — Pesquisa corrigida!",
+      "body": "Agora a pesquisa de músicas roda direto no celular via NewPipeExtractor, sem depender das instâncias públicas fora do ar. Mais estabilidade e rapidez na hora de buscar suas faixas."
+    },
     {
       "id": "nova-update-1.0.30-resultado",
       "title": "Novidade no Verdio (correção de bugs e novidades)",
